@@ -1,0 +1,34 @@
+{
+  "name": "jdk-docs",
+  "version": "1.0.0",
+  "description": "A minimal Electron application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.liyangit",
+    "productName": "JDK中文文档",
+    "directories": {
+      "output": "build"
+    },
+    "win": {
+      "target": "msi",
+      "icon": "./assets/favicon(256).ico"
+    }
+  },
+  "repository": "https://github.com/electron/electron-quick-start",
+  "keywords": [
+    "Electron",
+    "quick",
+    "start",
+    "tutorial",
+    "demo"
+  ],
+  "author": "liyangit",
+  "devDependencies": {
+    "electron": "^28.1.0",
+    "electron-builder": "^24.9.1"
+  }
+}
